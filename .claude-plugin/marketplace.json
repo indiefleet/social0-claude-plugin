@@ -1,0 +1,15 @@
+{
+  "name": "social0",
+  "owner": {
+    "name": "Social0",
+    "email": "support@social0.app"
+  },
+  "description": "The official Social0 plugin for Claude.",
+  "plugins": [
+    {
+      "name": "social0",
+      "source": "./",
+      "description": "Draft, schedule and publish social media posts from Claude to Instagram, TikTok, LinkedIn, X, YouTube, Facebook, Threads, Pinterest, Bluesky and Mastodon."
+    }
+  ]
+}

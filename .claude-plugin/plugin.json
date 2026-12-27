@@ -1,0 +1,25 @@
+{
+  "name": "social0",
+  "displayName": "Social0",
+  "version": "1.0.0",
+  "description": "Draft, schedule and publish social media posts from Claude to Instagram, TikTok, LinkedIn, X, YouTube, Facebook, Threads, Pinterest, Bluesky and Mastodon.",
+  "author": {
+    "name": "Social0",
+    "email": "support@social0.app",
+    "url": "https://social0.app"
+  },
+  "homepage": "https://social0.app/mcp",
+  "repository": "https://github.com/indiefleet/social0-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "scheduler",
+    "drafts",
+    "instagram",
+    "linkedin",
+    "tiktok",
+    "x",
+    "threads"
+  ],
+  "privacyPolicyUrl": "https://social0.app/privacy"
+}

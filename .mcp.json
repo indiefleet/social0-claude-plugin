@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "social0": { "type": "http", "url": "https://mcp.social0.app/mcp" }
+  }
+}
