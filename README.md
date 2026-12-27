@@ -12,6 +12,20 @@ Claude saves posts as drafts, shows you the exact text and accounts, and waits f
 - Find out why a post failed
 - Read comments and direct messages, and reply after you confirm the wording
 
+## What Claude can do in your name
+
+Once you sign in, the Social0 tools can act on your account and your connected social accounts:
+
+- **Publish:** post now, schedule posts, and repost an earlier post
+- **Change:** create, edit and duplicate drafts and scheduled posts, and upload media
+- **Delete:** delete drafts and scheduled posts. It can't delete posts that are already published
+- **Reply:** answer comments and direct messages, and like or hide comments
+- **Change access:** connect a social account, or disconnect one from Social0. Scheduled posts to a disconnected account won't go out
+- **Automate:** on X, repost a published post on a timer (auto-repost), or reply to it when it reaches a set number of likes or reposts (auto-plug)
+- **Webhooks:** create, edit, test and delete webhooks, which send post updates to a web address you choose
+
+It can't make payments or change your plan. Tools that publish, reply or delete are marked as destructive, so Claude can ask you before it uses them.
+
 ## Try it
 
 - "Turn this article into drafts for LinkedIn, X and Threads. Don't publish anything."
