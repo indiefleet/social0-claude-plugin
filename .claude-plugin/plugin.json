@@ -21,5 +21,8 @@
     "x",
     "threads"
   ],
-  "privacyPolicyUrl": "https://social0.app/privacy"
+  "privacyPolicyUrl": "https://social0.app/privacy",
+  "termsOfServiceUrl": "https://social0.app/terms",
+  "documentationUrl": "https://docs.social0.app/docs/mcp",
+  "supportUrl": "https://docs.social0.app/docs/support"
 }
